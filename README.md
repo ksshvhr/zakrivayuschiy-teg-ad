@@ -5,3 +5,5 @@
 Для просмотра откройте `index.html` в браузере. Сборка и установка зависимостей не нужны.
 
 Репозиторий: https://github.com/ksshvhr/zakrivayuschiy-teg-ad
+
+Опубликованный сайт: https://ksshvhr.github.io/zakrivayuschiy-teg-ad/
