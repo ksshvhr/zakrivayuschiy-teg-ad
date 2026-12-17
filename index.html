@@ -4,6 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Закрывающий тег</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./svg/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
     <link rel="stylesheet" href="./fonts/fonts.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/globals.css" />
@@ -11,8 +14,254 @@
     <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main></main>
+    <header class="header content-width">
+      <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+      <h1 class="header__title">Закрывающий тег</h1>
+    </header>
+    <main class="content-width">
+      <section class="card-list" aria-label="Дневник учёбы">
+        <article class="card">
+          <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--start" src="./images/desk-1.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 1 из 8 шагов" />
+            <span class="card__label">старт</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Первый маленький проект помогает увидеть связь между редактором и браузером. Для начала достаточно собрать страницу и убедиться, что её можно открыть.</p>
+              <p>Новый инструмент легче освоить на конкретной задаче, а не по списку команд.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--curiosity" src="./images/desk-2.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 2 из 8 шагов" />
+            <span class="card__label">структура</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Сначала нужно понять, за что отвечает каждый блок. Разметка описывает смысл, а стили уже помогают его увидеть.</p>
+              <p>Если отключить CSS, у страницы всё равно должны остаться понятные заголовки и порядок чтения.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">1 спринт: А если не получится?</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--doubt" src="./images/desk-3.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 3 из 8 шагов" />
+            <span class="card__label">проба</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Черновик позволяет проверить идею и не бояться его переделать. В нём быстрее видно, какие решения работают.</p>
+              <p>Вместо переделки всей страницы можно выбрать один элемент и довести его до нужного состояния.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--detail" src="./images/desk-4.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 4 из 8 шагов" />
+            <span class="card__label">точность</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Сравнивая вёрстку с макетом, хочется менять всё сразу. Лучше сначала проверить размеры основных блоков, а потом переходить к шрифту и отступам.</p>
+              <p>Иначе легко выровнять элемент на одном экране и получить неудобную страницу на другом.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--support" src="./images/desk-5.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 5 из 8 шагов" />
+            <span class="card__label">поддержка</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Свежий взгляд помогает заметить детали, к которым уже привыкла. Например, что декоративный значок без подписи похож на кнопку.</p>
+              <p>Хороший комментарий подсказывает не только что поправить, но и как проверить результат.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--search" src="./images/desk-6.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 6 из 8 шагов" />
+            <span class="card__label">варианты</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Иногда несколько строк с Grid заменяют множество ручных поправок. Сложное место проще обсудить, если можно показать два коротких варианта.</p>
+              <p>Хорошее решение легко объяснить: почему эти блоки стоят рядом и что произойдёт на узком экране.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--pause" src="./images/desk-7.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 7 из 8 шагов" />
+            <span class="card__label">пауза</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Когда перестаёшь различать эффект последних правок, помогает одна проверяемая гипотеза. Что произойдёт, если временно отключить конкретное правило?</p>
+              <p>Иногда лучше отойти от экрана и вернуться с понятным вопросом, а не с десятком новых исправлений.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <h2 class="card__title">«Сейчас я здесь»</h2>
+          <div class="card__image-wrap">
+            <img class="card__image card__image--now" src="./images/desk-8.svg" width="700" height="700" alt="Пиксельный ноутбук у окна: на экране 8 из 8 шагов" />
+            <span class="card__label">рост</span>
+          </div>
+          <div class="card__content">
+            <div class="card__text">
+              <p>Здесь сошлись смысловая разметка, гибкие размеры и обратная связь при нажатии. Они собираются в одну страницу, которую можно проверить с клавиатуры.</p>
+              <p>Важно посмотреть не только на первый экран: прокрутить карточки, попробовать лайки и проверить, куда возвращается фокус после закрытия окна.</p>
+            </div>
+            <div class="card__actions">
+              <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+                <g class="heart">
+                  <path class="contour" fill="var(--contour-color)" fill-rule="evenodd" d="M8 7h8v3h3v3h2v-3h3V7h8v3h3v12h-3v3h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8v-3H5V10h3z M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z"/>
+                  <path class="main-body" fill="transparent" fill-rule="evenodd" d="M8 10h8v3h3v3h2v-3h3v-3h8v12h-3v3h-3v3h-3v3h-6v-3h-3v-3h-3v-3H8z M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                  <path class="core" fill="transparent" d="M13 15h3v3h3v3h2v-3h3v-3h3v6h-3v3h-3v3h-2v-3h-3v-3h-3z"/>
+                </g>
+                <path class="sparks" fill="var(--animation-fill-color)" d="M0 10h3v3H0zm36 0h3v3h-3zM6 3h3v3H6zm24 0h3v3h-3zM18 0h3v3h-3zM0 24h3v3H0zm36 0h3v3h-3z"/>
+              </svg>
+              </button>
+              <button class="button card__like-button" type="button">
+                <span class="button__text">Like</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+      <button class="button save-button" type="button" aria-haspopup="dialog">
+        <svg class="save-button__icon" aria-hidden="true" width="21" height="21">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </main>
+    <dialog class="save-dialog" aria-labelledby="save-message">
+      <svg class="save-dialog__icon" aria-hidden="true" width="39" height="39">
+        <use href="./svg/floppy.svg#floppy"></use>
+      </svg>
+      <p id="save-message" class="save-dialog__message">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button save-dialog__ok" type="submit" autofocus><span class="button__text">ОК</span></button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
